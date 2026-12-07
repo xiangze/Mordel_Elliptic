@@ -8,9 +8,8 @@ for an elliptic curve $E$ defined over the rational numbers $Q$, the group of ra
 
 Define 
 
-G: Abelian group,
-
-Height:  `h : G → K`,  `K` is an Archimedean order field (e.g. $R$)
+- G: Abelian group,
+- Height:  `h : G → K`,  `K` is an Archimedean order field (e.g. $R$)
 
 and  Suppose
 
